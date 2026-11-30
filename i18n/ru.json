@@ -96,5 +96,7 @@
  "If we change how the app handles information, we will update this page and the effective date above before the change reaches the app.": "Если мы изменим обращение приложения с информацией, мы обновим эту страницу и дату вступления в силу до того, как изменение появится в приложении.",
  "Contact": "Контакты",
  "Questions about this policy or about Hoppy Blocks: <a href=\"mailto:hoppyblocks.support@gmail.com\">hoppyblocks.support@gmail.com</a>": "Вопросы об этой политике или о Hoppy Blocks: <a href=\"mailto:hoppyblocks.support@gmail.com\">hoppyblocks.support@gmail.com</a>",
- "<a href=\"../\">Hoppy Blocks support</a>": "<a href=\"../\">Поддержка Hoppy Blocks</a>"
+ "<a href=\"../\">Hoppy Blocks support</a>": "<a href=\"../\">Поддержка Hoppy Blocks</a>",
+ "A finished level with three stars": "Пройденный уровень с тремя звёздами",
+ "The language picker with 13 languages": "Выбор языка: 13 языков"
 }

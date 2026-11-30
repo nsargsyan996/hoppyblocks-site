@@ -96,5 +96,7 @@
  "If we change how the app handles information, we will update this page and the effective date above before the change reaches the app.": "앱의 정보 처리 방식을 바꾸는 경우, 변경 사항이 앱에 반영되기 전에 이 페이지와 위의 시행일을 업데이트합니다.",
  "Contact": "문의",
  "Questions about this policy or about Hoppy Blocks: <a href=\"mailto:hoppyblocks.support@gmail.com\">hoppyblocks.support@gmail.com</a>": "이 방침이나 Hoppy Blocks에 관한 문의: <a href=\"mailto:hoppyblocks.support@gmail.com\">hoppyblocks.support@gmail.com</a>",
- "<a href=\"../\">Hoppy Blocks support</a>": "<a href=\"../\">Hoppy Blocks 지원</a>"
+ "<a href=\"../\">Hoppy Blocks support</a>": "<a href=\"../\">Hoppy Blocks 지원</a>",
+ "A finished level with three stars": "별 세 개로 완료한 레벨",
+ "The language picker with 13 languages": "13개 언어를 고르는 언어 선택 화면"
 }

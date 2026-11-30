@@ -96,5 +96,7 @@
  "If we change how the app handles information, we will update this page and the effective date above before the change reaches the app.": "アプリの情報の扱いを変更する場合は、その変更がアプリに反映される前に、このページと上記の施行日を更新します。",
  "Contact": "お問い合わせ",
  "Questions about this policy or about Hoppy Blocks: <a href=\"mailto:hoppyblocks.support@gmail.com\">hoppyblocks.support@gmail.com</a>": "このポリシーや Hoppy Blocks についてのご質問：<a href=\"mailto:hoppyblocks.support@gmail.com\">hoppyblocks.support@gmail.com</a>",
- "<a href=\"../\">Hoppy Blocks support</a>": "<a href=\"../\">Hoppy Blocks サポート</a>"
+ "<a href=\"../\">Hoppy Blocks support</a>": "<a href=\"../\">Hoppy Blocks サポート</a>",
+ "A finished level with three stars": "3つ星でクリアしたレベル",
+ "The language picker with 13 languages": "13言語から選べる言語選択"
 }

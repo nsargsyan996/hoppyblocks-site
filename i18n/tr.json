@@ -96,5 +96,7 @@
  "If we change how the app handles information, we will update this page and the effective date above before the change reaches the app.": "Uygulamanın bilgileri işleme şeklini değiştirirsek, değişiklik uygulamaya gelmeden önce bu sayfayı ve yukarıdaki yürürlük tarihini güncelleriz.",
  "Contact": "İletişim",
  "Questions about this policy or about Hoppy Blocks: <a href=\"mailto:hoppyblocks.support@gmail.com\">hoppyblocks.support@gmail.com</a>": "Bu politika ya da Hoppy Blocks hakkında sorular: <a href=\"mailto:hoppyblocks.support@gmail.com\">hoppyblocks.support@gmail.com</a>",
- "<a href=\"../\">Hoppy Blocks support</a>": "<a href=\"../\">Hoppy Blocks destek</a>"
+ "<a href=\"../\">Hoppy Blocks support</a>": "<a href=\"../\">Hoppy Blocks destek</a>",
+ "A finished level with three stars": "Üç yıldızla bitirilmiş bir seviye",
+ "The language picker with 13 languages": "13 dilli dil seçici"
 }
