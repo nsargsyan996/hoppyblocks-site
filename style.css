@@ -10,6 +10,12 @@
     box-sizing: border-box;
 }
 
+/* Images can't be dragged out of the page. */
+img {
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
 body {
     margin: 0;
     background: linear-gradient(180deg, #151c52 0%, var(--night) 45%, #070a22 100%) fixed;

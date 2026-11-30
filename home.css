@@ -4,6 +4,12 @@
     font-display: swap;
     src: url("fonts/poppins-latin-800-normal.woff2") format("woff2");
 }
+
+/* Images can't be dragged out of the page. */
+img {
+    -webkit-user-drag: none;
+    user-select: none;
+}
 @font-face {
     font-family: "Poppins";
     font-weight: 600;
