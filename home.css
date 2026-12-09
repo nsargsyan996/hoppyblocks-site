@@ -660,6 +660,11 @@ main,
     max-width: 56ch;
 }
 
+.studio-card .studio-play {
+    margin-top: 8px;
+    font-weight: 600;
+}
+
 .yt {
     display: inline-flex;
     align-items: center;
