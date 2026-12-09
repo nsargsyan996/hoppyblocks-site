@@ -225,6 +225,26 @@ main,
         border-color 0.15s ease;
 }
 
+/* App Store: drawn like Apple's own badge (black, white logo and text, thin grey edge). */
+.store.store-ios {
+    background: #000;
+    border: 1px solid #a6a6a6;
+    color: #fff;
+}
+
+.store.store-ios svg {
+    fill: #fff;
+    margin-top: -3px;
+}
+
+.store.store-ios small {
+    color: #fff;
+}
+
+.store.store-ios:hover {
+    border-color: #fff;
+}
+
 .store:not([href]) {
     cursor: default;
 }
